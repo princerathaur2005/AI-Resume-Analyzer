@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>AI Resume Analyzer & Job Recommendation</h1>
+
+<form action="/predict" method="post" enctype="multipart/form-data">
+
+<input type="file" name="resume_file" accept=".pdf" required>
+
+<br><br>
+
+<button type="submit">Analyze Resume</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
